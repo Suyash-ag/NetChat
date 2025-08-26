@@ -1,0 +1,19 @@
+# NetChat - Multi-Client Chat Application
+# Python Standard Library Dependencies (no installation required)
+# 
+# The following modules are used but are part of Python's standard library:
+# - socket      (TCP/IP networking)
+# - threading   (Multi-threading support)
+# - tkinter     (GUI framework)
+# - datetime    (Date and time handling)
+# - sys         (System-specific parameters)
+# - time        (Time-related functions)
+#
+# No external packages required - this project uses only Python standard library!
+#
+# Python Version Requirements:
+# Python 3.6 or higher is recommended for best compatibility
+#
+# Optional packages for enhanced features (not required for basic functionality):
+# colorama>=0.4.0    # Cross-platform colored terminal text (optional)
+# pygame>=2.0.0      # For future sound notification features (optional)
